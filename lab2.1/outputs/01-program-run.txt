@@ -1,0 +1,5 @@
+=== Process Information ===
+My Process ID (PID): 28354
+Parent Process ID: 7897
+Current Time: Thu Dec 17 10:27:18 2026
+Executable Path: /proc/self/exe

@@ -1,0 +1,1 @@
+extern __pid_t getpid (void) __THROW;
