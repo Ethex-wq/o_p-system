@@ -1,0 +1,2 @@
+Enter a number (positive for success, negative for fail): Success
+Exit code: 0
