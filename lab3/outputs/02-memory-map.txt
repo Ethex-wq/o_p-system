@@ -1,0 +1,8 @@
+....... Variable Addresses .......
+
+global_init   : 0x561a58390030  (Data segment)
+global_uninit : 0x561a58390038  (BSS segment)
+local_var     : 0x7fffd43476cc  (Stack)
+heap_var data : 0x561a66aec010  (Heap)
+
+Stack - Heap difference: 46065361729212 bytes (0x29e56d85b6bc)
