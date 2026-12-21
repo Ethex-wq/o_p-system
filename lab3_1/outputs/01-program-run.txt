@@ -1,0 +1,6 @@
+Addresses:
+Data (Global Initialized): 0x55fe8efa2020
+Text String (ROData): 0x55fe8efa0008
+Text Code (Function): 0x55fe8ef9f149
+Executing within the text segment instruction block.
+Ready for Text/Data segment inspection!

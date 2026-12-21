@@ -1,0 +1,125 @@
+Breakpoint 1 at 0x11d1: file demo2.c, line 23.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, main () at demo2.c:23
+Dump of assembler code for function check_execution:
+   0x0000555555555149 <+0>:	push   %rbp
+   0x000055555555514a <+1>:	mov    %rsp,%rbp
+   0x000055555555514d <+4>:	lea    0xed4(%rip),%rax        # 0x555555556028
+   0x0000555555555154 <+11>:	mov    %rax,%rdi
+   0x0000555555555157 <+14>:	call   0x555555555030 <puts@plt>
+   0x000055555555515c <+19>:	nop
+   0x000055555555515d <+20>:	pop    %rbp
+   0x000055555555515e <+21>:	ret
+End of assembler dump.
+Symbols from "/home/ethex/o_p-system/lab3_1/demo2".
+Native process:
+	Using the running image of child process 30598.
+	While running this, GDB does not access memory from...
+Local exec file:
+	`/home/ethex/o_p-system/lab3_1/demo2', file type elf64-x86-64.
+	Entry point: 0x555555555060
+	0x0000555555554350 - 0x0000555555554374 is .note.gnu.build-id
+	0x0000555555554374 - 0x0000555555554390 is .interp
+	0x0000555555554390 - 0x00005555555543b4 is .gnu.hash
+	0x00005555555543b8 - 0x0000555555554478 is .dynsym
+	0x0000555555554478 - 0x000055555555450c is .dynstr
+	0x000055555555450c - 0x000055555555451c is .gnu.version
+	0x0000555555554520 - 0x0000555555554550 is .gnu.version_r
+	0x0000555555554550 - 0x0000555555554628 is .rela.dyn
+	0x0000555555554628 - 0x0000555555554658 is .rela.plt
+	0x0000555555555000 - 0x0000555555555017 is .init
+	0x0000555555555020 - 0x0000555555555050 is .plt
+	0x0000555555555050 - 0x0000555555555058 is .plt.got
+	0x0000555555555060 - 0x00005555555551e7 is .text
+	0x00005555555551e8 - 0x00005555555551f1 is .fini
+	0x0000555555556000 - 0x00005555555560e8 is .rodata
+	0x00005555555560e8 - 0x000055555555611c is .eh_frame_hdr
+	0x0000555555556120 - 0x00005555555561ec is .eh_frame
+	0x00005555555561f0 - 0x0000555555556210 is .note.gnu.property
+	0x0000555555556210 - 0x0000555555556230 is .note.ABI-tag
+	0x0000555555557dd0 - 0x0000555555557dd8 is .init_array
+	0x0000555555557dd8 - 0x0000555555557de0 is .fini_array
+	0x0000555555557de0 - 0x0000555555557fc0 is .dynamic
+	0x0000555555557fc0 - 0x0000555555557fe8 is .got
+	0x0000555555557fe8 - 0x0000555555558010 is .got.plt
+	0x0000555555558010 - 0x0000555555558030 is .data
+	0x0000555555558030 - 0x0000555555558038 is .bss
+	0x00007ffff7fc6238 - 0x00007ffff7fc625c is .note.gnu.build-id in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc6260 - 0x00007ffff7fc6398 is .hash in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc6398 - 0x00007ffff7fc64f4 is .gnu.hash in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc64f8 - 0x00007ffff7fc68a0 is .dynsym in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc68a0 - 0x00007ffff7fc6b51 is .dynstr in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc6b52 - 0x00007ffff7fc6ba0 is .gnu.version in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc6ba0 - 0x00007ffff7fc6c8c is .gnu.version_d in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc6c90 - 0x00007ffff7fc6ca8 is .rela.dyn in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc6ca8 - 0x00007ffff7fc6cd0 is .relr.dyn in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc7000 - 0x00007ffff7fef1d1 is .text in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ff0000 - 0x00007ffff7ff66e0 is .rodata in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ff66e0 - 0x00007ffff7ff66e1 is .stapsdt.base in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ff66e4 - 0x00007ffff7ff7268 is .eh_frame_hdr in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ff7268 - 0x00007ffff7ffaec4 is .eh_frame in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ffb5a0 - 0x00007ffff7ffce60 is .data.rel.ro in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ffce60 - 0x00007ffff7ffcfe0 is .dynamic in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ffcfe0 - 0x00007ffff7ffd000 is .got in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ffd000 - 0x00007ffff7ffd84c is .data in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7ffd860 - 0x00007ffff7ffe2e0 is .bss in /lib64/ld-linux-x86-64.so.2
+	0x00007ffff7fc4120 - 0x00007ffff7fc4170 is .hash in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4170 - 0x00007ffff7fc41d4 is .gnu.hash in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc41d8 - 0x00007ffff7fc4340 is .dynsym in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4340 - 0x00007ffff7fc43dc is .dynstr in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc43dc - 0x00007ffff7fc43fa is .gnu.version in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4400 - 0x00007ffff7fc4438 is .gnu.version_d in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4438 - 0x00007ffff7fc4558 is .dynamic in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4560 - 0x00007ffff7fc4588 is .rodata in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4588 - 0x00007ffff7fc45ec is .note in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc45ec - 0x00007ffff7fc4640 is .eh_frame_hdr in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc4640 - 0x00007ffff7fc47a0 is .eh_frame in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc47a0 - 0x00007ffff7fc558d is .text in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc558d - 0x00007ffff7fc5643 is .altinstructions in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7fc5643 - 0x00007ffff7fc5677 is .altinstr_replacement in system-supplied DSO at 0x7ffff7fc4000
+	0x00007ffff7dac388 - 0x00007ffff7dac3ac is .note.gnu.build-id in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dac3b0 - 0x00007ffff7db0570 is .hash in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7db0570 - 0x00007ffff7db56c4 is .gnu.hash in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7db56c8 - 0x00007ffff7dc81c0 is .dynsym in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dc81c0 - 0x00007ffff7dd0b88 is .dynstr in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd0b88 - 0x00007ffff7dd2472 is .gnu.version in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd2478 - 0x00007ffff7dd2ac8 is .gnu.version_d in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd2ac8 - 0x00007ffff7dd2b18 is .gnu.version_r in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd2b18 - 0x00007ffff7dd3340 is .rela.dyn in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd3340 - 0x00007ffff7dd38e0 is .rela.plt in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd38e0 - 0x00007ffff7dd39f8 is .relr.dyn in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd4000 - 0x00007ffff7dd43d0 is .plt in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd43d0 - 0x00007ffff7dd43e0 is .plt.got in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7dd4400 - 0x00007ffff7f3b4ad is .text in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f3c000 - 0x00007ffff7f62060 is .rodata in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f62060 - 0x00007ffff7f62061 is .stapsdt.base in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f62080 - 0x00007ffff7f620e0 is rodata.cst32 in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f620e0 - 0x00007ffff7f620fc is .interp in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f620fc - 0x00007ffff7f69b80 is .eh_frame_hdr in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f69b80 - 0x00007ffff7f8e6a8 is .eh_frame in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8e6a8 - 0x00007ffff7f8eca8 is .gcc_except_table in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8eca8 - 0x00007ffff7f8ecc8 is .note.gnu.property in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8ecc8 - 0x00007ffff7f8ece8 is .note.ABI-tag in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8fb98 - 0x00007ffff7f8fbc8 is .tdata in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8fbc8 - 0x00007ffff7f8fc18 is .tbss in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8fbc8 - 0x00007ffff7f8fbe0 is .init_array in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f8fbe0 - 0x00007ffff7f92940 is .data.rel.ro in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f92940 - 0x00007ffff7f92b80 is .dynamic in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f92b80 - 0x00007ffff7f92ff8 is .got in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f93000 - 0x00007ffff7f94688 is .data in /usr/lib/x86_64-linux-gnu/libc.so.6
+	0x00007ffff7f946a0 - 0x00007ffff7fa1d90 is .bss in /usr/lib/x86_64-linux-gnu/libc.so.6
+$1 = (int *) 0x555555558020 <data_global_var>
+0x555555558020 <data_global_var>:	0x12345678
+$2 = 0x555555556008 " Text_Segment_Verification"
+0x555555556008:	" Text_Segment_Verification"
+$3 = (const char **) 0x555555558028 <text_string_literal>
+0x555555558020 <data_global_var>:	0x78	0x56	0x34	0x12
+Addresses:
+Data (Global Initialized): 0x555555558020
+Text String (ROData): 0x555555556008
+Text Code (Function): 0x555555555149
+Executing within the text segment instruction block.
+Ready for Text/Data segment inspection!
+[Inferior 1 (process 30598) exited normally]
