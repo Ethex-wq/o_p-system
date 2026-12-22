@@ -1,0 +1,5 @@
+Addresses:
+BSS (Global): 0x5616fd368034
+Stack (Local): 0x7fff2966f914
+Heap (Dynamic): 0x56170e6e9010
+Ready for GDB inspection!
