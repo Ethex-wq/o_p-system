@@ -1,0 +1,3 @@
+Starting balance: 1000
+Expected balance: 1000
+Final balance:    -332220

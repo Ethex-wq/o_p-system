@@ -33,3 +33,5 @@ lab5/type4
 lab6/process_approach
 lab7/pcb_table
 lab7/pcb_size
+race_condition/bank_race
+race_condition/log_race
