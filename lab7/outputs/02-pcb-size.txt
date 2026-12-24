@@ -1,0 +1,6 @@
+sizeof(struct PCB) = 32 bytes
+offset of pid          = 0
+offset of state        = 4
+offset of pc           = 8
+offset of cpu_registers = 12
+offset of burst_time   = 28
